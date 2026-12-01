@@ -20,7 +20,7 @@ jobs:
     # Skip safely until the AWS variables have been added in GitHub settings.
     if: ${{ vars.AWS_ROLE_ARN != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Log in to AWS (OIDC, no stored keys)
         uses: aws-actions/configure-aws-credentials@v4
